@@ -1,16 +1,33 @@
-# Firebase React Todo List App
+# Firebase React Time Management App
 
-A full-stack Todo List application built with React, Firebase, and a built-in calendar view. Features Google Sign-In authentication, real-time task management, and a beautiful calendar interface to visualize your tasks.
+A comprehensive time-themed web application built with React and Firebase. Features Google Sign-In authentication, real-time task management, and a complete suite of time tools including Clock, Stopwatch, Timer, and TodoList with calendar view.
+
+## Project Requirements Fulfilled
+
+This application meets the requirements for building a time-themed webpage as specified in the project requirements:
+
+✅ **CLOCK** - Real-time digital clock with current date and time  
+✅ **STOPWATCH** - Precision stopwatch with lap times and millisecond accuracy  
+✅ **TIMER** - Countdown timer with presets and custom time settings  
+✅ **TODOLIST** - Full-featured task management with calendar integration  
+✅ **TIME-BASED FEATURES** - Everything related to time management in one application
 
 ## Features
 
-- 🔐 **Google Sign-In Authentication** - Secure user authentication with Firebase Auth
+### Time Tools Suite
+- 🕐 **Real-time Clock** - Beautiful digital clock with current date and time display
+- ⏱️ **Precision Stopwatch** - High-accuracy stopwatch with lap times and millisecond precision
+- ⏰ **Smart Timer** - Countdown timer with presets, custom settings, and notifications
 - 📝 **Task Management** - Create, edit, delete, and mark tasks as completed
 - 📅 **Built-in Calendar View** - Visualize your tasks on a beautiful calendar interface
+
+### Technical Features
+- 🔐 **Google Sign-In Authentication** - Secure user authentication with Firebase Auth
 - 🔥 **Firebase Firestore** - Real-time database with user-specific data
 - 🎨 **Modern UI** - Beautiful interface built with Tailwind CSS
 - 📱 **Responsive Design** - Works perfectly on desktop and mobile devices
 - 🔒 **Security** - Firestore security rules ensure users only access their own data
+- 🎯 **Navigation** - Easy switching between Todo List and Time Tools
 
 ## Tech Stack
 
@@ -99,24 +116,47 @@ src/
 │   ├── Login.jsx           # Google Sign-In component
 │   ├── TaskForm.jsx        # Add/Edit task form
 │   ├── TaskItem.jsx        # Individual task display
-│   └── TodoList.jsx        # Main task list component
+│   ├── TodoList.jsx        # Main task list component
+│   ├── TimeTools.jsx       # Time tools container with navigation
+│   ├── Clock.jsx           # Real-time clock component
+│   ├── Stopwatch.jsx       # Stopwatch with lap times
+│   ├── Timer.jsx           # Countdown timer component
+│   └── Calendar.jsx        # Calendar view for tasks
 ├── contexts/
 │   └── AuthContext.jsx     # Authentication context
 ├── services/
 │   └── calendarService.js  # (Not used - replaced with built-in calendar)
 ├── firebase.js             # Firebase configuration
-├── App.jsx                 # Main app component
+├── App.jsx                 # Main app component with navigation
 └── main.jsx               # App entry point
 ```
 
 ## Usage
 
+### Todo List Features
 1. **Sign In**: Click "Sign in with Google" to authenticate
 2. **Add Tasks**: Click "Add Task" to create new tasks
 3. **Set Due Dates**: Add due dates to see tasks on the calendar view
 4. **Manage Tasks**: Edit, delete, or mark tasks as completed
 5. **Calendar View**: Switch to calendar view to see tasks by date
 6. **Filter**: Use the filter buttons to view all, pending, or completed tasks
+
+### Time Tools Features
+1. **Clock**: View real-time current time and date
+2. **Stopwatch**: 
+   - Click "Start" to begin timing
+   - Click "Lap" to record lap times
+   - Click "Stop" to pause
+   - Click "Reset" to clear
+3. **Timer**:
+   - Use preset times (5min, 10min, 15min, etc.)
+   - Set custom time with hours, minutes, seconds
+   - Start, pause, resume, and stop countdown
+   - Get notifications when timer completes
+
+### Navigation
+- Switch between "Todo List" and "Time Tools" using the navigation buttons
+- Each time tool (Clock, Stopwatch, Timer) has its own tab within the Time Tools section
 
 ## Deployment
 
